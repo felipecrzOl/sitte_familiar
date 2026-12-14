@@ -1,0 +1,12 @@
+{
+  "bolsas": [
+    { "id": 1, "nome": "Bolsa Transversal Caramelo", "preco": 189.9, "cor": "#b5793f", "descricao": "Perfeita para o dia a dia, com alça regulável." },
+    { "id": 2, "nome": "Bolsa Tote Preta", "preco": 249.9, "cor": "#26221f", "descricao": "Espaçosa, cabe notebook e tudo que você precisa." },
+    { "id": 3, "nome": "Bolsa de Ombro Creme", "preco": 219.9, "cor": "#e8dcc4", "descricao": "Elegante e combina com qualquer look." },
+    { "id": 4, "nome": "Mini Bolsa Dourada", "preco": 159.9, "cor": "#c9a86a", "descricao": "Para festa e ocasiões especiais." },
+    { "id": 5, "nome": "Bolsa Mochila Verde", "preco": 279.9, "cor": "#5a6b3f", "descricao": "Prática, com bolso interno e zíper reforçado." },
+    { "id": 6, "nome": "Bolsa Carteira Rosa", "preco": 99.9, "cor": "#c46b7a", "descricao": "Pequena por fora, organizada por dentro." }
+  ]
+}
+
+
