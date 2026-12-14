@@ -1,0 +1,36 @@
+{
+  "bolsas": [
+    {
+      "id": 1,
+      "nome": "Bolsa de Ombro Marrom",
+      "preco": 189.9,
+      "cor": "#b5793f",
+      "foto": "https://imgs.search.brave.com/ryE552_0VasTrLC1kVsZKnbvlBIHfiah3n3bIIafuuo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jb3Jl/bGxvLmZiaXRzc3Rh/dGljLm5ldC9pbWcv/cC9ib2xzYS1kZS1v/bWJyby1jb3Vyby1t/YXJyb20tYnJpZGFv/LWRvdXJhZG8tMTU4/NzE0LzM1MTc0MC04/LmpwZz93PTExMDAm/dj0yMDI2MTIwNDEx/NDQmZm9ybWF0PXdl/YnA",
+      "descricao": "Bolsa de ombro em couro marrom, com detalhe dourado."
+    },
+    {
+      "id": 2,
+      "nome": "Bolsa Elegante",
+      "preco": 249.9,
+      "cor": "#26221f",
+      "foto": "https://imgs.search.brave.com/8S6PYgHe7-GQSxBHzN0oCiBpmvUD0LLsaxOBn5Ccpfo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jb3Jl/bGxvLnZ0ZXhhc3Nl/dHMuY29tL2FycXVp/dm9zL2lkcy84MTMw/OTctNDM4LjUtNDM4/LjU_dj02MzkxNzE1/NzY0OTQ0MDAwMDAm/d2lkdGg9NDM4LjUm/aGVpZ2h0PTQzOC41/JmFzcGVjdD10cnVl",
+      "descricao": "Modelo elegante para o dia a dia."
+    },
+    {
+      "id": 3,
+      "nome": "Bolsa de Mão Vermelha",
+      "preco": 159.9,
+      "cor": "#c46b7a",
+      "foto": "https://imgs.search.brave.com/UhHusgbAcP0RiIVTa4L0lyAZmM_1ZtbaYaPGWp04udw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jb3Jl/bGxvLmZiaXRzc3Rh/dGljLm5ldC9pbWcv/cC9ib2xzYS1kZS1t/YW8tcGVxdWVuYS1j/b3Vyby12ZXJtZWxo/by1hbGNhLW1ldGFs/aWNhLTE1OTU1MS8z/ODIwOTQtMy5qcGc_/dz0xMTAwJnY9MjAy/NjExMTEwOTIwJmZv/cm1hdD13ZWJw",
+      "descricao": "Bolsa de mão pequena, com alça metálica."
+    },
+    {
+      "id": 4,
+      "nome": "Bolsa Tote Marrom",
+      "preco": 279.9,
+      "cor": "#5a6b3f",
+      "foto": "https://imgs.search.brave.com/KeoiPwy9O-3_TX-3grl018-vbOUvxadTBf-pce0DwK0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jb3Jl/bGxvLmZiaXRzc3Rh/dGljLm5ldC9pbWcv/cC9ib2xzYS10b3Rl/LWdyYW5kZS1jb3Vy/by1tYXJyb20tYm9s/c29zLWUtZml2ZWxh/cy0xNTk2MjgvMzgy/NTA2LTIuanBnP3c9/MTEwMCZ2PTIwMjYx/MTI2MTc0MCZmb3Jt/YXQ9d2VicA",
+      "descricao": "Bolsa tote grande, com bolsos e fivelas."
+    }
+  ]
+}
